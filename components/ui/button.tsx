@@ -27,7 +27,7 @@ export const Button: FunctionComponent<IButtonProps> = ({
   } else {
     return (
       <Link
-        href={path as string}
+        href={encodeURI(path as string)}
         target={newTab ? "_blank" : "_self"}
         className={btnClass}
       >
