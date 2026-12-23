@@ -4,7 +4,7 @@ import { Section } from "../../components/layout/section";
 import { Heading } from "../../components/ui/heading";
 import { getAllPosts, getPostBySlug } from "../../utils/api";
 import markdownToHtml from "../../utils/markdownToHTML";
-import { Params } from "next/dist/server/router";
+type Params = { params: { slug: string } };
 import "prismjs/themes/prism-tomorrow.css";
 import { Button } from "../../components/ui/button";
 import { Card } from "../../components/ui/card";

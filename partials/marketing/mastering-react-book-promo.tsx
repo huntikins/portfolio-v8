@@ -23,8 +23,11 @@ export const PromoEBook: FunctionComponent = () => {
             <b className="bg-primary text-light p-1">exclusive 20% discount!</b>{" "}
             Don&apos;t miss this opportunity to level up your web development
             prowess.{" "}
-            <Link href="/books/master-react-js-comprehensive-guide-scalable-web-applications">
-              <a  className="inline-link">Click here to unlock your React potential and save 20% today!</a>
+            <Link
+              href="/books/master-react-js-comprehensive-guide-scalable-web-applications"
+              className="inline-link"
+            >
+              Click here to unlock your React potential and save 20% today!
             </Link>
           </p>
         </div>
